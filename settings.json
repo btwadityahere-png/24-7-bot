@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
+    "ip": "school-smpp.mcsh.gg",
     "port": 25565,
-    "version": "",
+    "version": "26.4.1",
     "try-creative": false
   },
   "position": {
